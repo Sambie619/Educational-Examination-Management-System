@@ -58,3 +58,67 @@ The system is built using Java web technologies with a strong focus on clean arc
 
 ## 🗂️ Project Structure
 
+luminar_exam_management
+│
+├── src/main/java
+│ └── com.luminar
+│ ├── controller
+│ ├── dao
+│ ├── model
+│ └── util
+│
+├── src/main/webapp
+│ ├── admin
+│ ├── academics
+│ ├── trainer
+│ ├── hr
+│ ├── css
+│ ├── js
+│ ├── login.jsp
+│ └── signup.jsp
+│
+├── WEB-INF
+│ ├── lib
+│ └── web.xml
+
+---
+
+## 🔐 Authentication & Security
+- Session-based authentication
+- Role-based authorization
+- Restricted access to protected pages
+
+---
+
+## 📌 Key Highlights
+- Real-world academic workflow design
+- Rule-driven evaluation logic
+- Support for combined batches
+- Clean separation of roles and responsibilities
+- SQL-optimized reporting
+
+---
+
+## 📄 How to Run
+1. Import project into **Eclipse (Dynamic Web Project)**
+2. Configure **Apache Tomcat**
+3. Create database and tables using provided SQL scripts
+4. Update DB credentials in `DBUtil.java`
+5. Run on server and access via browser
+
+---
+
+## 📈 Future Enhancements
+- PDF/Excel report export
+- Pagination and search
+- UI enhancement using Bootstrap
+- Analytics dashboard
+
+---
+
+## 👨‍💻 Author
+**Sabin Shah**  
+Computer Science Graduate | Java Web Developer
+
+---
+
