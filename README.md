@@ -1,124 +1,98 @@
-#  Academic Examination & Evaluation Management System
+# 🎓 Academic Examination & Evaluation Management System
 
-ExamFlow is a role-based web application designed to manage the complete academic examination lifecycle, including exam creation, student allocation, evaluation, scoring, and reporting.  
-The system is built using Java web technologies with a strong focus on clean architecture, database-driven workflows, and real-world academic processes.
-
----
-
-## 🚀 Features
-
-### 👤 Role-Based Access
-- **Admin** – Manage departments, courses, and batches
-- **Academics** – Create exams, define passing criteria, allocate students, assign evaluators, and view reports
-- **Trainer** – View assigned exams and enter student scores
-- **HR** – View academic performance reports
+A full-stack, role-based web application for managing academic examinations, students, batches (including combined batches), evaluations, and performance reports.  
+Built using **Java, JSP, Servlets, JDBC, MySQL**, and deployed on **Apache Tomcat**, following a clean **MVC architecture**.
 
 ---
 
-### 📘 Exam Management
-- Exam mode creation (Aptitude, Technical, Practical, etc.)
-- Flexible passing criteria with multiple grading levels
-- Exam creation linked to batches or combined batches
-- Student allocation with eligibility control
+## 🚀 Key Features
+
+### 🔐 Authentication & Role-Based Access
+- Secure login with session management
+- Role isolation using Servlet Filters
+- Supported roles:
+  - **Admin**
+  - **Academics**
+  - **Trainer**
+  - **HR**
+- Direct URL access prevention
 
 ---
 
-### 🧑‍🎓 Student Management
-- Add and manage students
-- Support for combined batches
-- Student experience management (optional, editable)
+### 🏫 Admin Module
+- Department Management (Add / Edit / Delete)
+- Course Management
+- Batch Management
+- Supports **normal batches** and **combined batches**
 
 ---
 
-### 🧮 Evaluation & Scoring
-- Trainer-based exam evaluation
-- Automatic grading using rule-based passing criteria
-- Secure score storage with comments
+### 🎓 Academics Module
+- Create **combined batches** using batch mapping
+- Student management (Add / Edit / Disable)
+- Student experience management
+- Exam mode configuration
+- Passing criteria with **rule-driven grading**
+- Exam creation and scheduling
+- Allocate students to exams (supports combined batches)
+- Assign trainers for evaluation
+- Generate academic reports
 
 ---
 
-### 📊 Reports
+### 🧑‍🏫 Trainer Module
+- View only **assigned exams**
+- Enter student scores and comments
+- Automatic result/status assignment based on passing criteria
+- Access performance reports
+
+---
+
+### 🧑‍💼 HR Module
+- View academic performance reports
+- Read-only access with strict role isolation
+
+---
+
+## 📊 Reports
 - Exam-wise Result Report
 - Batch-wise Performance Report
-- Student-wise Progress Report
-- Dynamic SQL-based reports using joins and filters
+- Student-wise Progress Report  
+(All generated dynamically using JDBC and SQL joins)
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
-- **Backend:** Java, JSP, Servlets, JDBC  
-- **Frontend:** HTML, CSS, JavaScript,Bootstrap  
-- **Database:** MySQL  
-- **Server:** Apache Tomcat  
-- **Tools:** Eclipse IDE, MySQL Workbench  
+- **Backend:** Java, JSP, Servlets, JDBC
+- **Frontend:** HTML, CSS, Bootstrap
+- **Database:** MySQL
+- **Server:** Apache Tomcat 9
 - **Architecture:** MVC (Model–View–Controller)
 
 ---
 
-## 🗂️ Project Structure
-
-luminar_exam_management
-│
-├── src/main/java
-│ └── com.luminar
-│ ├── controller
-│ ├── dao
-│ ├── model
-│ └── util
-│
-├── src/main/webapp
-│ ├── admin
-│ ├── academics
-│ ├── trainer
-│ ├── hr
-│ ├── css
-│ ├── js
-│ ├── login.jsp
-│ └── signup.jsp
-│
-├── WEB-INF
-│ ├── lib
-│ └── web.xml
+## 🔐 Security Highlights
+- Servlet Filter–based authorization
+- Session validation on all protected routes
+- Automatic session invalidation on server restart
+- Role-based URL access control
 
 ---
 
-## 🔐 Authentication & Security
-- Session-based authentication
-- Role-based authorization
-- Restricted access to protected pages
+## 🗄 Database Highlights
+- Normalized relational schema
+- Foreign key constraints for integrity
+- Batch mapping for combined batches
+- Rule-based grading via passing criteria
+- Complex SQL joins for reports
 
 ---
 
-## 📌 Key Highlights
-- Real-world academic workflow design
-- Rule-driven evaluation logic
-- Support for combined batches
-- Clean separation of roles and responsibilities
-- SQL-optimized reporting
+## ▶ How to Run the Project
 
----
-
-## 📄 How to Run
-1. Import project into **Eclipse (Dynamic Web Project)**
-2. Configure **Apache Tomcat**
-3. Create database and tables using provided SQL scripts
-4. Update DB credentials in `DBUtil.java`
-5. Run on server and access via browser
-
----
-
-## 📈 Future Enhancements
-- PDF/Excel report export
-- Pagination and search
-- UI enhancement using Bootstrap
-- Analytics dashboard
-
----
-
-## 👨‍💻 Author
-**Sabin Shah**  
-Computer Science Graduate | Java Web Developer
-
----
+1. Import the project into **Eclipse** as a *Dynamic Web Project*
+2. Configure **MySQL** and update DB credentials in `DBUtil`
+3. Deploy on **Apache Tomcat 9**
+4. Access the application at:
 
